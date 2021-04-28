@@ -1,7 +1,7 @@
 # Daily Standup
 * [x] Monday
 * [x] Tuesday
-* [ ] Wednesday
+* [x] Wednesday
 * [ ] Thursday
 * [ ] Friday
 
