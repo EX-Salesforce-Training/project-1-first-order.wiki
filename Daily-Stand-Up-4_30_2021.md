@@ -1,6 +1,6 @@
 # Danny Tran:
 * Worked on Presentation
-  * Try to reduce time taking.
+  * Try to reduce time.
 * Study for the certification exam.
 
 # Jared Longnecker:
