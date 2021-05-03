@@ -1,6 +1,7 @@
 # Danny Tran:
-* Finished up the VF page.
-* Study for the exam and cert exam.
+* Added some final features to the VF page.
+  * Wrote a test class for it.
+* Study for the exam.
 
 # Jared Longnecker:
 * Studying for the exam
@@ -8,6 +9,6 @@
   * Touched up logic used in VF page.
 
 # Phong Nguyen:
-* Added some final features to the VF page.
-  * Wrote a test class for it.
-* Study for the exam.
+* Finished up the VF page.
+  * Finalize styling.
+* Study for the exam and cert exam.
