@@ -2,8 +2,8 @@
 * [x] Monday
 * [x] Tuesday
 * [x] Wednesday
-* [ ] Thursday
-* [ ] Friday
+* [x] Thursday
+* [x] Friday
 
 # Story Points
 - Presentation: 6
@@ -15,7 +15,7 @@
 - Optional Deploy: 8
 
 # Velocity
-- 
+- 72
 
 # Retrospective
-* [ ] Done
+* [x] Done
