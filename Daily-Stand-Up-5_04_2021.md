@@ -14,5 +14,3 @@
 * Did some trailhead to prep for cert exam.
 
 
-# Alex Bruce:
-* 
