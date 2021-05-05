@@ -1,7 +1,7 @@
 # Danny Tran:
 * Touch up some security issues regarding digital experience
   * Most of the problem stem from user access level which causes null access because they weren't allowed any access to query anything
-  * Achieve 100% code coverage with the correct user running
+  * Rewrite a lot of tests to get 100% coverage with the correct user running
 * Presentation practiced
 
 # Jared Longnecker:
